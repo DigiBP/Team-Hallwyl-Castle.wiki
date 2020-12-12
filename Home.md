@@ -4,8 +4,8 @@ Menu:
 * [1. Introduction](#1-introduction)
 * [2. AS-IS Process](#2-as-is-process)
 * [3. TO-BE Process](#3-to-be-process) 
-* 4. Running the Process
-* 5. Links to Deliverables 
+* [4. Running the Process](#4-running-the-process)
+* [5. Links to Deliverables](#5-links-to-deliverables) 
 
 
 ## 1 Introduction
@@ -13,8 +13,6 @@ Menu:
 ### Improved anesthetic patient management 
 
 When a patient is programmed for surgery, he is scheduled to see the anesthetist prior to the intervention. A great deal of information must be gathered during the preanesthetic consultation (current treatments, health conditions, previous surgeries). This information is often missing or unavailable until the moment of the consultation. During the consultation, many important decisions regarding pre-, peri- and post-operative care are taken. Communication with the General Practitioner or with other specialists is often necessary to organise preoperative exams or to manage the patient’s treatment before admission. The anesthesia protocol is decided according to the type of surgery, the length of stay (inpatient or outpatient settings) and must of course be tailored to fit the patient’s condition. Particular exams and postoperative care are also adapted and organised during this consultation. 
-
-A digital consultation tool should be designed to ensure all the information is available at the time of consultation and to help the anesthetist compute the anesthetic risk and decide which management is best adapted to each particular patient. If the risk is considered too high, the surgery should be either postponed pending further investigations or even cancelled should the risk be deemed too high. 
 
 On the day of the surgery, the patient is often taken care of by another anesthetic team and it is therefore of the utmost importance that this team is thoroughly informed of the decisions taken during the preanesthetic consultation. It ensures that the patient receives the right treatment, that the last exams have been seen and analysed and that each step of the anesthesia corresponds to what was previously discussed with him. 
 
@@ -33,41 +31,36 @@ In summary, the current process has consequences for the actors involved:
 * For the patient, there is a risk of surgery delay, and in the worst case, sub-standard surgery preparation and care.
 
 We believe that there is tremendous potential to improve this process through the digitization of patient information collection, integration of scheduling and patient information requests, and automated risk assessment.
- 
-
- 
+  
 
 ## 3 TO-BE Process  
 
 The main goal of a new model is to minimize the usage of human resources and to perform the surgery as soon as possible. 
 
-A digital consultation tool should be designed to help the anaesthetist compute the anaesthetic risk and to decide which management is best adapted to each particular patient. If the risk is considered too high, the surgery should be either postponed pending further investigations or even cancelled should the risk be deemed too high. 
+A digital consultation tool should be designed to help the anesthetist compute the anesthetic risk and to decide which management is best adapted to each particular patient. If the risk is considered too high, the surgery should be either postponed pending further investigations or even cancelled should the risk be deemed too high. 
 
- 
+The following development steps were considered important improvements to ensure complete and timely provision of patient data, and to ensure better personalized patient management in anesthetic care: 
+* Digitalisation of documentation 
+* Flow of information between different systems/institutions 
+* Risk assessment  
+* Decision support tool 
 
-The following development steps were considered important improvements to ensure complete and timely provision of patient data, and to ensure better personalized patient management in anaesthetic care; 
+Step-by-step review of implemented improvements: 
 
-Digitalisation of documentation 
+1. The process of scheduling appointment: 
 
-Flow of information between different systems/institutions 
+* in the process «as-is» scheduling anesthesia consultation is a human task; in the model «to-be» the same task will be done automatically with the help of an external software 
+* the patient receives a link to a form, where he provides all the information needed to perform an appointment 
 
-Risk assessment  
+> For this step, a schedule was created in [Vyte API](https://www.vyte.in) with defined available slots for appointment (from 8 to 12 and 13 to 18, Monday to Friday). When the process starts it looks for free slots for a period extending from 14 to 21 days after the request has been submitted. It then automatically books the first free slot for our patient.
 
-Decision support tool 
+2. Sending appointment  
 
- 
+* in the process «as-is» the appointment is then sent to the patient by regular mail and it is again a human task which can be subject to error 
+* the patient receives a link to a form, where he provides all the information needed to perform an appointment
 
-Implemented improvements: 
 
-1)    The process of scheduling appointment 
-
-      in the process «as-is» scheduling anaesthesia consultation is a human task; in the model «to-be» the same task will be done automatically with a help of external software 
-
-      patient receives a link with a form, where he provides all the information needed to perform an appointment 
-
-  
-
-2)    Document are checked in advance 
+2. Document are checked in advance 
 
       In the process “as-is” documents are checked during the doctor’s appointment, in the model “to-be” they are checked in advance, making the length of doctor appointment shorter as well as the whole process faster, using automatic external services instead of human resources 
 
@@ -88,3 +81,6 @@ The “ASA score” prediction is done with a help of machine learning
 The path of surgery is done with a help of decision table based on “ASA score” 
 
  
+## 4 Running the Process 
+
+## 5 Links to Deliverables 
