@@ -1,28 +1,43 @@
 Welcome to the Team-Hallwyl-Castle wiki!
 
 Menu:
-* [1. Introduction to Use Case - Improved Anaesthetic Patient Management](#1.-introduction)
-* [2. AS-IS Process](#2.-as-is-process)
-* 3. TO-BE Process 
+* [1. Introduction](#1-introduction)
+* [2. AS-IS Process](#2-as-is-process)
+* [3. TO-BE Process](#3-to-be-process) 
 * 4. Running the Process
 * 5. Links to Deliverables 
 
-## 1. Introduction to Use Case - Improved Anaesthetic Patient Management
 
-When a patient is programmed for surgery, he is scheduled to see the anaesthetist prior to the intervention. A great deal of information must be gathered during the preanesthetic consultation (current treatments, health conditions, previous surgeries). This information is often missing or unavailable until the moment of the consultation. During the consultation, many important decisions regarding pre-, peri- and post-operative care are taken. Communication with the General Practitioner or with other specialists is often necessary to organise preoperative exams or to manage the patient’s treatment before admission. The anaesthesia protocol is decided according to the type of surgery, the length of stay (inpatient or outpatient settings) and must of course be tailored to fit the patient’s condition. Particular exams and postoperative care are also adapted and organised during this consultation. 
+## 1 Introduction
 
-A digital consultation tool should be designed to ensure all the information is available at the time of consultation and to help the anaesthetist compute the anaesthetic risk and decide which management is best adapted to each particular patient. If the risk is considered too high, the surgery should be either postponed pending further investigations or even cancelled should the risk be deemed too high. 
+### Improved anesthetic patient management 
 
-On the day of the surgery, the patient is often taken care of by another anaesthetic team and it is therefore of the utmost importance that this team is thoroughly informed of the decisions taken during the preanesthetic consultation. It ensures that the patient receives the right treatment, that the last exams have been seen and analysed and that each step of the anaesthesia corresponds to what was previously discussed with him. 
+When a patient is programmed for surgery, he is scheduled to see the anesthetist prior to the intervention. A great deal of information must be gathered during the preanesthetic consultation (current treatments, health conditions, previous surgeries). This information is often missing or unavailable until the moment of the consultation. During the consultation, many important decisions regarding pre-, peri- and post-operative care are taken. Communication with the General Practitioner or with other specialists is often necessary to organise preoperative exams or to manage the patient’s treatment before admission. The anesthesia protocol is decided according to the type of surgery, the length of stay (inpatient or outpatient settings) and must of course be tailored to fit the patient’s condition. Particular exams and postoperative care are also adapted and organised during this consultation. 
+
+A digital consultation tool should be designed to ensure all the information is available at the time of consultation and to help the anesthetist compute the anesthetic risk and decide which management is best adapted to each particular patient. If the risk is considered too high, the surgery should be either postponed pending further investigations or even cancelled should the risk be deemed too high. 
+
+On the day of the surgery, the patient is often taken care of by another anesthetic team and it is therefore of the utmost importance that this team is thoroughly informed of the decisions taken during the preanesthetic consultation. It ensures that the patient receives the right treatment, that the last exams have been seen and analysed and that each step of the anesthesia corresponds to what was previously discussed with him. 
 
 
-## 2. AS-IS Process 
+## 2 AS-IS Process 
 
+The current pre-surgery Anesthesia consultation process has a number of sub-optimal aspects.  At the same time, this process is a critical step to ensure that the right anesthesia plan is put in place for each and every patient, and a number of important decisions are made based on the information provided. The current process therefore can unfortunately have a negative impact on the patient journey and the surgery preparation process as a whole.
+
+It is indeed common for the anesthetist to possess insufficient or incomplete patient information at the point of the consultation. This is caused by two main factors; firstly a lack of integration between the scheduling of the patient consultation and the request for information between the hospital and the patient’s family doctor or general practitioner. This creates a risk that the patient arrives for the consultation, but the required health information has not yet been provided. Secondly, there is a lack of standardization of the patient information requests, so the family doctor may not always know which patient health data is required to conduct a full anesthesia assessment, with the risk that key information is missing at the consultation. Both situations mean the anesthetist is then not able to complete the anesthesia assessment.
+
+Furthermore, even in cases where all the necessary information is available to the anesthetist at the consultation, our experts from the field of Anesthesia confirm that further issues exist regarding how the information is used to make an Anesthesia risk assessment. A major failing of the current process is the inconsistent and subjective calculation of anesthesia risk categories, or ASA score, with a need for an evidence-based algorithm to support the ASA assessment.
+
+In summary, the current process has consequences for the actors involved:
+* For Anesthetists, there is frequent disruption and inefficiency in their consultation process, and their decisions may be compromised by incomplete information.
+* For surgeons, there is a risk of disrupted surgery schedules due to delays in the Anesthesia consultation and assessment process.
+* For the patient, there is a risk of surgery delay, and in the worst case, sub-standard surgery preparation and care.
+
+We believe that there is tremendous potential to improve this process through the digitization of patient information collection, integration of scheduling and patient information requests, and automated risk assessment.
  
 
  
 
-3.0 TO-BE Process  
+## 3 TO-BE Process  
 
 The main goal of a new model is to minimize the usage of human resources and to perform the surgery as soon as possible. 
 
