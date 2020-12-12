@@ -50,18 +50,18 @@ Step-by-step review of implemented improvements:
 1. The process of scheduling appointment: 
 
 * in the process «as-is» scheduling anesthesia consultation is a human task; in the model «to-be» the same task will be done automatically with the help of an external software 
-* the patient receives a link to a form, where he provides all the information needed to perform an appointment 
 
 > For this step, a schedule was created in [Vyte API](https://www.vyte.in) with defined available slots for appointment (from 8 to 12 and 13 to 18, Monday to Friday). When the process starts it looks for free slots for a period extending from 14 to 21 days after the request has been submitted. It then automatically books the first free slot for our patient.
 
 2. Sending appointment  
 
-* in the process «as-is» the appointment is then sent to the patient by regular mail and it is again a human task which can be subject to error 
-* the patient receives a link to a form, where he provides all the information needed to perform an appointment
+* in the process «as-is» the appointment is then sent to the patient by regular mail and it is again a human task which can be subject to error (wrong date/time, wrong patient, etc)
 
+> In our new model, the appointment is sent by e-mail to the patient and the information is directly gathered from the http answer from the Scheduling API. Integromat was used to as integration software as a service to pass the information and automatize the process.
 
-2. Document are checked in advance 
+3. Documents are checked in advance 
 
+* the patient receives a link to a form, where he provides all the information needed to perform an appointment 
       In the process “as-is” documents are checked during the doctor’s appointment, in the model “to-be” they are checked in advance, making the length of doctor appointment shorter as well as the whole process faster, using automatic external services instead of human resources 
 
       In the process “as-is” an information about the patient information being gathered in the data store, in the model “to-be” the data is then sent to external service integromat 
