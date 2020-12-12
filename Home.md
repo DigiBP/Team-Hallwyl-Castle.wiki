@@ -1,25 +1,20 @@
 Welcome to the Team-Hallwyl-Castle wiki!
 
 Menu:
-* 1.0 Introduction to Use Case - Improved Anaesthetic Patient Management
-* 2.0 AS-IS Process
-* 3.0 TO-BE Process  
+* [1. Introduction to Use Case - Improved Anaesthetic Patient Management](#1.-introduction)
+* 2. AS-IS Process
+* 3. TO-BE Process 
+* 4. Running the Process
+* 5. Links to Deliverables 
 
-1.0 Introduction to Use Case - Improved Anaesthetic Patient Management 
+## 1. Introduction to Use Case - Improved Anaesthetic Patient Management
 
-When a patient is programmed for surgery, he/she is scheduled to see the anaesthetist prior to the intervention (a pre-anaesthetic consultation).   A great deal of information must be collated, reviewed and discussed during the pre-anaesthetic consultation (current treatments, health conditions, previous surgeries). However, often some of the information is missing or unavailable until the moment of the consultation.  
-
- 
+When a patient is programmed for surgery, he/she is scheduled to see the anaesthetist prior to the intervention (a pre-anaesthetic consultation). A great deal of information must be collated, reviewed and discussed during the pre-anaesthetic consultation (current treatments, health conditions, previous surgeries). However, often some of the information is missing or unavailable until the moment of the consultation.  
 
 During the consultation, many important decisions regarding pre-, peri- and post-operative care are taken. Communication with the General Practitioner or with other specialists is often necessary to organise preoperative exams or to manage the patient’s treatment before admission. The anaesthesia protocol is decided according to the type of surgery, the length of stay (inpatient or outpatient settings) and must of course be tailored to fit the patient’s condition. Particular exams and postoperative care are also adapted and organised during this consultation. 
 
-  
-
 On the day of the surgery, the patient is often taken care of by another anaesthetic team and it is therefore of the utmost importance that this team is thoroughly informed of the decisions taken during the preanesthetic consultation. It ensures that the patient receives the right treatment, that the last exams have been seen and analysed and that each step of the anaesthesia corresponds to what was previously discussed with him. 
 
- 
-
- 
 
 2.0 AS-IS Process 
 
