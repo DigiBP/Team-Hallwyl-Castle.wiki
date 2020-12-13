@@ -98,7 +98,7 @@ To test the whole process, we created fake patient ID. Here you can find a link 
 
 **3. Timeline trick**
 
-For testing purposes we defined the waiting time before checking the patients database to 3 minutes. We let the describing to "wait 7 days" because we thought in "a real situation" it would be logical to wait more to let the patient fill the form. If the patient has not filled the form within 7 days then his appointment is canceled and the process should start again. In real life situation our process would then look like this:
+For testing purposes we defined the waiting time before checking the patients database to 3 minutes. We let the describing to "wait 7 days" because we thought in "a real situation" it would be logical to wait more to let the patient fill the form. If the patient has not filled the form within 7 days then his appointment is canceled and the process should start again. In real life situation our process would then look more like this:
 
 Again we did not do it for 2 reasons:
 - avoid waiting 7 days for each test
@@ -109,5 +109,7 @@ Again we did not do it for 2 reasons:
 ## 5 Links to Deliverables 
 
 Link to cloud-based instantiation of our cloud-based deployment:
+
 Link to our pitch presentation video:
+
 Link to our presentation slides:
