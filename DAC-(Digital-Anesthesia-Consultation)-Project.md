@@ -65,10 +65,11 @@ Step-by-step review of implemented improvements:
 
 **3. Digital Patient Form**
  
-* In the process “as-is” documents are checked during the doctor’s appointment, in the model “to-be” they are checked in advance, making the length of doctor appointment shorter as well as the whole process faster, using automatic external services instead of human resources 
-* In the process “as-is” information about the patient are being gathered in the data store, in the model “to-be” the data is then sent to external service integromat 
-* After 7 days, the model checks (thanks to the patient ID) if the patient filled out the form. If it is not the case the appointment is canceled and the process must be started again.
-* if a patient did not fill out the form in 7 days – with a help of timer, consultation is automatically cancelled 
+* In the process “as-is” documents are checked during the doctor’s appointment, in the model “to-be” they are checked in advance, making the length of doctor appointment shorter as well as the whole process faster, using automatic external services instead of human resources.
+* In the process “as-is” information about the patient is being gathered during the consultation and on paper, so it still needs to be entered to the system, in the "to-be" process the data is collected digitally with the help of a Patient Info Form which is filled out prior to the appointment.
+* After 7 days, the model checks (thanks to the patient ID) if the patient filled out the form. If it is not the case the appointment is canceled. The patient will be notified and the process must be started again.
+
+> In our new model the patient fills out a Google Forms and the data is then stored. After seven days the system checks if the patient filled out the form and retrieves the information with the help of Integromat.
 
 **4. Check Form Completeness** 
 
