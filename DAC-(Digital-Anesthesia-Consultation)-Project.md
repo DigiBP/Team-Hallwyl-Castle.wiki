@@ -86,7 +86,7 @@ Step-by-step review of implemented improvements:
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20model%202.png" align="center" height="450" width="550" ></img>
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20prediction.png" align="center" height="450" width="550" ></img>  
 
-**6. Anesthetic 'Path Decision Support Tool** 
+**6. Anesthetic Path Decision Support Tool** 
 
 * The DAC is now used as a Decision Support tool, where the ML algorithm-generated ASA is used to compliment the physician's own Expert Opinion, based on his/her physical consultation with the patient (where all the basic patient information is also available).
 
@@ -116,7 +116,7 @@ Again we did not do it for 2 reasons:
 
 **4. Working with the decision table**
 
-While the decision table 
+While the decision table itself is fully automated, the final data field required to evaluate the decision table rules, Expert Opinion, must be entered by the physician at the Consult Patient task.  The physician must enter either 'Proceed', 'Further Assess' or 'Do not proceed'.
 
 ## 5 Links to Deliverables 
 
