@@ -71,7 +71,11 @@ Step-by-step review of implemented improvements:
 
 > In our new model the patient fills out a Google Forms and the data is then stored. After seven days the system checks if the patient filled out the form and retrieves the information with the help of Integromat.
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(1).png" align="center" height="300" width="600" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(1).png" align="center" height="300" width="800" ></img>
+
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(2).png" align="center" height="400" width="250" ></img>
+
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(3).png" align="center" height="400" width="250" ></img>
 
 **4. Check Form Completeness** 
 
