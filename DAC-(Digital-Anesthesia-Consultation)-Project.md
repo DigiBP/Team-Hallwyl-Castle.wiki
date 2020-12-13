@@ -60,8 +60,8 @@ Step-by-step review of implemented improvements:
 
 > In our new model, the appointment is sent by e-mail to the patient and the information is directly gathered from the http answer from the Scheduling API. Integromat was used to as integration software as a service to pass the information and automatize the process.
 
-<a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" align="center" height="300" width="600" ></a>
-<a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" height="400" width="250" ></a>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" align="center" height="300" width="600" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" height="400" width="250" ></img>
 
 **3. Digital Patient Form**
  
@@ -83,8 +83,8 @@ Step-by-step review of implemented improvements:
 
 > A dataset of 300 fictitious patients was generated. Random data were generated for 7 characteristics (smoking status, alcohol consumption, BMI, pacemaker, heart disease, recent heart disease and other severe illness) asked in the patient form and important for determining the ASA risk score. The data were manually corrected when necessary (if pacemaker is true then heart disease is true) and scored by an anesthetist following the ASA recommendations. This dataset was used to create and train a machine learning model on [bigML](https://bigml.com). This ML model was then used as remote API to make ASA score prediction on the data entered by the patient.
 
-<a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20model%202.png" align="center" height="450" width="550" ></a>
-<a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20prediction.png" align="center" height="450" width="550" ></a>  
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20model%202.png" align="center" height="450" width="550" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20prediction.png" align="center" height="450" width="550" ></img>  
 
 **6. Anesthetic path based on decision table** 
 
