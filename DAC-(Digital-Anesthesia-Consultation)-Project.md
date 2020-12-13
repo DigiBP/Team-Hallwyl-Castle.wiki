@@ -88,9 +88,9 @@ Step-by-step review of implemented improvements:
 
 **6. Anesthetic 'Path Decision Support Tool** 
 
-* As mentioned in the previous section, in the 'as-is' process the risk assessment is done purely by human.  The 'to-be' model introduces a machine learning algorithm to provide systematic way of calculating the ASA, which is a key input to decide the next course of action in the anesthetic path.  The DAC is now used as a Decision Support tool, where the ML algorithm-generated ASA is used to compliment the physician's own Expert Opinion, based on his/her physical consultation with the patient (where all the basic patient information is also available).
+* The DAC is now used as a Decision Support tool, where the ML algorithm-generated ASA is used to compliment the physician's own Expert Opinion, based on his/her physical consultation with the patient (where all the basic patient information is also available).
 
-To execute this, the Business Rule Task 'Decide Assessment Path' automatically takes the ML-generated ASA score plus the Expert Opinion input that is requested in the 'Consult Patient' user task.' 
+>  To execute this, the Business Rule Task 'Decide Assessment Path' automatically takes the ML-generated ASA score plus the Expert Opinion input that is requested in the 'Consult Patient' user task.' 
 
 Based on a set of Business Rules in the decision table 'DecideAssessmentPath', the decision table automatically triages the patient anesthetic path to "Proceed to Anesthesia Prep', 'Conduct Further Assessment' or 'Notify surgery cancellation'.  The rules have been set such the ML-generated score will take precedence in cases that are clearly low risk based on the patient information, enabling the patient to proceed to subsequent anesthetic path steps (preventing any unnecessary delays), but will intervene to recommend further assessment in cases where there is significant risk based on the ML-generated score but the physician has indicated to further assessment required.  The physician retains the ability to over-rule if he/she believes for whatever reason the patient should not undergo anesthesia.
 
