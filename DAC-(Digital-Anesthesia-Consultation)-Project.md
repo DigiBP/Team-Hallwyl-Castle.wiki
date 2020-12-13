@@ -110,7 +110,7 @@ When the process begins, it is really important to enter correct data. The e-mai
 
 **2. Patient Database**
 
-To test the whole process, we created fake patient ID. Here you can find a link to the already existing patients so you don't have to create new ones. Remember that a patient ID is unique and if the same ID is used for different patients it might create troubles.
+To test the whole process, we created fake patient ID. [Here](https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Google%20Forms%20Data/Patient%20Information%20Form%20Answers%20-%20Form%20Answers.csv) you can find a link to the already existing patients so you don't have to create new ones. Remember that a patient ID is unique and if the same ID is used for different patients it might create troubles.
 
 **3. Timeline trick**
 
