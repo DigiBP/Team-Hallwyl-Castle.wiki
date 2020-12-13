@@ -63,23 +63,51 @@ Step-by-step review of implemented improvements:
 <a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" align="center" height="300" width="600" ></a>
 <a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" height="400" width="250" ></a>
 
-**3. Documents are checked in advance**
+**3. Digital Patient Form**
  
 * In the process “as-is” documents are checked during the doctor’s appointment, in the model “to-be” they are checked in advance, making the length of doctor appointment shorter as well as the whole process faster, using automatic external services instead of human resources 
 * In the process “as-is” information about the patient are being gathered in the data store, in the model “to-be” the data is then sent to external service integromat 
 * After 7 days, the model checks (thanks to the patient ID) if the patient filled out the form. If it is not the case the appointment is canceled and the process must be started again.
 * if a patient did not fill out the form in 7 days – with a help of timer, consultation is automatically cancelled 
 
-  
+**4. Check Form Completeness** 
 
-5. Machine learning does the risk assessment based on received data 
+* In the "as-is" process, it is possible for the patient to come to the consultation without his completed form or with not enough information about his health status. Even if the form is complete the anesthetist can only see it when the patient gives it during the consultation   
+* In the "to-be" process, the patient must complete his form for the consultation to take place.
 
-* In the process “as-is” the risk assessment is done by a human, in the model “to-be” it is done with a help of machine learning, which was trained with data set and decision table 
-* The “ASA score” prediction is done with a help of machine learning  
+> After 7 days, the model checks (thanks to the patient ID) if the patient filled out the form. If it is not the case the appointment is canceled and the process must be started again.
+ 
+**5. Machine learning for risk assessment** 
 
-The path of surgery is done with a help of decision table based on “ASA score” 
+* In the process “as-is” the risk assessment is done by a human, in the model “to-be” it is done with the help of machine learning 
+
+> A dataset of 300 fictitious patients was generated. Random data were generated for 7 characteristics (smoking status, alcohol consumption, BMI, pacemaker, heart disease, recent heart disease and other severe illness) asked in the patient form and important for determining the ASA risk score. The data were manually corrected when necessary (if pacemaker is true then heart disease is true) and scored by an anesthetist following the ASA recommendations. This dataset was used to create and train a machine learning model on [bigML](https://bigml.com). This ML model was then used as remote API to make ASA score prediction on the data entered by the patient. 
+
+**6. Anesthetic path based on decision table** 
 
  
-## 4 Running the Process 
+## 4 Running the Process
+
+**1. Entering correct data**
+
+When the process begins, it is really important to enter correct data. The e-mail address should be a valid one that you have access to, otherwise you won't receive the e-mail destined to the patient. The patient ID is also very important as it allows patient identification during the whole process. We used 6-digits numbers to identify our patient. You can either create a new patient ID or use one that is already existing (see next point Patient Database).
+
+**2. Patient Database**
+
+To test the whole process, we created fake patient ID. Here you can find a link to the already existing patients so you don't have to create new ones. Remember that a patient ID is unique and if the same ID is used for different patients it might create troubles.
+
+**3. Timeline trick**
+
+For testing purposes we defined the waiting time before checking the patients database to 3 minutes. We let the describing to "wait 7 days" because we thought in "a real situation" it would be logical to wait more to let the patient fill the form. If the patient has not filled the form within 7 days then his appointment is canceled and the process should start again. In real life situation our process would then look like this:
+
+Again we did not do it for 2 reasons:
+- avoid waiting 7 days for each test
+- avoid loop (if waiting time is set to 3 minutes) with too many appointments for just one patient
+
+**4. Working with the decision table**
 
 ## 5 Links to Deliverables 
+
+Link to cloud-based instantiation of our cloud-based deployment:
+Link to our pitch presentation video:
+Link to our presentation slides:
