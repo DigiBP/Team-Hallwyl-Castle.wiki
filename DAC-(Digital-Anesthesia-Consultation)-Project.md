@@ -81,7 +81,10 @@ Step-by-step review of implemented improvements:
 
 * In the process “as-is” the risk assessment is done by a human, in the model “to-be” it is done with the help of machine learning 
 
-> A dataset of 300 fictitious patients was generated. Random data were generated for 7 characteristics (smoking status, alcohol consumption, BMI, pacemaker, heart disease, recent heart disease and other severe illness) asked in the patient form and important for determining the ASA risk score. The data were manually corrected when necessary (if pacemaker is true then heart disease is true) and scored by an anesthetist following the ASA recommendations. This dataset was used to create and train a machine learning model on [bigML](https://bigml.com). This ML model was then used as remote API to make ASA score prediction on the data entered by the patient. 
+> A dataset of 300 fictitious patients was generated. Random data were generated for 7 characteristics (smoking status, alcohol consumption, BMI, pacemaker, heart disease, recent heart disease and other severe illness) asked in the patient form and important for determining the ASA risk score. The data were manually corrected when necessary (if pacemaker is true then heart disease is true) and scored by an anesthetist following the ASA recommendations. This dataset was used to create and train a machine learning model on [bigML](https://bigml.com). This ML model was then used as remote API to make ASA score prediction on the data entered by the patient.
+
+<a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20model%202.png" align="center" height="450" width="550" ></a>
+<a href="url"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20prediction.png" align="center" height="450" width="550" ></a>  
 
 **6. Anesthetic path based on decision table** 
 
