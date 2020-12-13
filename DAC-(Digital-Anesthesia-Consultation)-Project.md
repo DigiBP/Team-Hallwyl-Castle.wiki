@@ -73,9 +73,8 @@ Step-by-step review of implemented improvements:
 
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(1).png" align="center" height="300" width="800" ></img>
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(2).png" align="center" height="400" width="250" ></img>
-
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(3).png" align="center" height="400" width="250" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(2).png" align="center" height="600" width="400" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(3).png" align="center" height="600" width="400" ></img>
 
 **4. Check Form Completeness** 
 
