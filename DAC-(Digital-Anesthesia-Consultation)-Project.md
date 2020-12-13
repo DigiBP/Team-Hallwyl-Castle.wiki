@@ -23,14 +23,14 @@ The current pre-surgery Anesthesia consultation process has a number of sub-opti
 
 It is indeed common for the anesthetist to possess insufficient or incomplete patient information at the point of the consultation. This is caused by two main factors; firstly a lack of integration between the scheduling of the patient consultation and the request for information between the hospital and the patient’s family doctor or general practitioner. This creates a risk that the patient arrives for the consultation, but the required health information has not yet been provided. Secondly, there is a lack of standardization of the patient information requests, so the family doctor may not always know which patient health data is required to conduct a full anesthesia assessment, with the risk that key information is missing at the consultation. Both situations mean the anesthetist is then not able to complete the anesthesia assessment.
 
-Furthermore, even in cases where all the necessary information is available to the anesthetist at the consultation, our experts from the field of Anesthesia confirm that further issues exist regarding how the information is used to make an Anesthesia risk assessment. A major failing of the current process is the inconsistent and subjective calculation of anesthesia risk categories, or ASA score, with a need for an evidence-based algorithm to support the ASA assessment.
+Furthermore, even in cases where all the necessary information is available to the anesthetist at the consultation, further issues exist regarding how the information is used to make an Anesthesia risk assessment. A major failing of the current process is the inconsistent and subjective calculation of anesthesia risk categories, or ASA score, with a need for an evidence-based algorithm to support the ASA assessment.
 
 In summary, the current process has consequences for the actors involved:
 * For Anesthetists, there is frequent disruption and inefficiency in their consultation process, and their decisions may be compromised by incomplete information.
 * For surgeons, there is a risk of disrupted surgery schedules due to delays in the Anesthesia consultation and assessment process.
 * For the patient, there is a risk of surgery delay, and in the worst case, sub-standard surgery preparation and care.
 
-We believe that there is tremendous potential to improve this process through the digitization of patient information collection, integration of scheduling and patient information requests, and automated risk assessment.
+We believe it is possible tp improve this process through the digitization of patient information collection, integration of scheduling and patient information requests, and automated risk assessment.
   
 
 ## 3 TO-BE Process  
@@ -86,9 +86,14 @@ Step-by-step review of implemented improvements:
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20model%202.png" align="center" height="450" width="550" ></img>
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20prediction.png" align="center" height="450" width="550" ></img>  
 
-**6. Anesthetic path based on decision table** 
+**6. Anesthetic 'Path Decision Support Tool** 
 
- 
+* As mentioned in the previous section, in the 'as-is' process the risk assessment is done purely by human.  The 'to-be' model introduces a machine learning algorithm to provide systematic way of calculating the ASA, which is a key input to decide the next course of action in the anesthetic path.  The DAC is now used as a Decision Support tool, where the ML algorithm-generated ASA is used to compliment the physician's own Expert Opinion, based on his/her physical consultation with the patient (where all the basic patient information is also available).
+
+To execute this, the Business Rule Task 'Decide Assessment Path' automatically takes the ML-generated ASA score plus an Expert Opinion input that is requested in the 'Consult Patient' user task.' Based on the patient consultation and the available patient information, the physician should enter his/her personal judgement.
+
+Based on a set of Business Rules in the decision table 'DecideAssessmentPath', the decision table automatically triages the patient anesthetic path to "Proceed to Anesthesia Prep', 'Conduct Further Assessment' or 'Notify surgery cancellation'.  The rules have been set such the ML-generated score will take precedence in cases that are clearly low risk based on the patient information, enabling the patient to proceed to subsequent anesthetic path steps (preventing unnecessary delays), but will intervene to recommend further assessment in cases where there is significant risk based on the ML-generated score
+
 ## 4 Running the Process
 
 **1. Entering correct data**
@@ -108,6 +113,8 @@ Again we did not do it for 2 reasons:
 - avoid loop (if waiting time is set to 3 minutes) with too many appointments for just one patient
 
 **4. Working with the decision table**
+
+
 
 ## 5 Links to Deliverables 
 
