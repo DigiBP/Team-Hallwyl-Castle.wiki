@@ -66,7 +66,8 @@ Step-by-step review of implemented improvements:
 **3. Digital Patient Form**
  
 * In the "as-is" process the patient needs to fill a form on paper and needs to bring it with him to the consultation. There is the risk, that he either forgets the form or just did not provide all necessary information.
-* In the "to-be" process the patient fills out the form digitally prior to appointment. Every field is mandatory, so we can ensure that the patient fills everything needed. The data is later sent back, therefore it is ensured that the information is available at the time of the consultation.
+* In the "to-be" process the patient fills out the form digitally prior to appointment. Every field is mandatory, so we can ensure that the patient fills everything needed and no important information is missing.
+
 > In our new model the patient fills out a Google Forms and the data is then stored. After seven days the system checks if the patient filled out the form. We used Integromat as an integration software as a service to pass the information back to the process.
 
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(1).png" align="center" height="300" width="800" ></img>
