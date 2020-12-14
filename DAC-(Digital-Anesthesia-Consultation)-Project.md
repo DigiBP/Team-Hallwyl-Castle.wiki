@@ -30,7 +30,7 @@ In summary, the current process has consequences for the actors involved:
 * For surgeons, there is a risk of disrupted surgery schedules due to delays in the Anesthesia consultation and assessment process.
 * For the patient, there is a risk of surgery delay, and in the worst case, sub-standard surgery preparation and care.
 
-We believe it is possible tp improve this process through the digitization of patient information collection, integration of scheduling and patient information requests, and automated risk assessment.
+We believe it is possible to improve this process through the digitization of patient information collection, integration of scheduling and patient information requests, and automated risk assessment.
   
 
 ## 3 TO-BE Process  
@@ -65,11 +65,9 @@ Step-by-step review of implemented improvements:
 
 **3. Digital Patient Form**
  
-* In the process “as-is” documents are checked during the doctor’s appointment, in the model “to-be” they are checked in advance, making the length of doctor appointment shorter as well as the whole process faster, using automatic external services instead of human resources.
-* In the process “as-is” information about the patient is being gathered during the consultation and on paper, so it still needs to be entered to the system, in the "to-be" process the data is collected digitally with the help of a Patient Info Form which is filled out prior to the appointment.
-* After 7 days, the model checks (thanks to the patient ID) if the patient filled out the form. If it is not the case the appointment is canceled. The patient will be notified and the process must be started again.
-
-> In our new model the patient fills out a Google Forms and the data is then stored. After seven days the system checks if the patient filled out the form and retrieves the information with the help of Integromat.
+* In the "as-is" process the patient needs to fill a form on paper and needs to bring it with him to the consultation. There is the risk, that he either forgets the form or just did not provide all necessary information.
+* In the "to-be" process the patient fills out the form digitally prior to appointment. Every field is mandatory, so we can ensure that the patient fills everything needed. The data is later sent back, therefore it is ensured that the information is available at the time of the consultation.
+> In our new model the patient fills out a Google Forms and the data is then stored. After seven days the system checks if the patient filled out the form. We used Integromat as an integration software as a service to pass the information back to the process.
 
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(1).png" align="center" height="300" width="800" ></img>
 
