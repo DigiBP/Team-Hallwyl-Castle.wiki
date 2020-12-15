@@ -32,7 +32,7 @@ In summary, the current process has consequences for the actors involved:
 
 We believe it is possible to improve this process through the digitization of patient information collection, integration of scheduling and patient information requests, and automated risk assessment.
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Full BPMN and DMN/AS-IS.png" align="center" height="500"></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Full BPMN and DMN/AS-IS.png" width=100%></img>
 
 ## 3 TO-BE Process  
 
