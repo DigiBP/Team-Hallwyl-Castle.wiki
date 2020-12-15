@@ -130,8 +130,6 @@ While the decision table itself is fully automated, the final data field require
 
 ## 5 Links to Deliverables 
 
-Link to cloud-based instantiation of our cloud-based deployment:
+[Link to cloud-based instantiation of our cloud-based deployment](https://digibp-hallwyl.herokuapp.com/app/tasklist/default/#/?searchQuery=%5B%5D&filter=1b7bf421-19c2-11eb-a162-164d6ffbe272&sorting=%5B%7B%22sortBy%22:%22created%22,%22sortOrder%22:%22desc%22%7D%5D&viewbox=%7B%22Definitions_0dlz5e2%22:%7B%22x%22:1599.4780564263322,%22y%22:-0.8009404388714734,%22width%22:1014.1065830721003,%22height%22:775.8620689655172%7D%7D)
 
-Link to our pitch presentation video:
-
-Link to our presentation slides:
+[Link to our pitch presentation video](https://www.youtube.com/watch?v=x1POPJZK8nk&feature=youtu.be)
