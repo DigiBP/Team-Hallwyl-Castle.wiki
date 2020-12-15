@@ -63,10 +63,9 @@ Step-by-step review of implemented improvements:
 
 > In our new model, the appointment is sent by e-mail to the patient and the information is directly gathered from the http answer from the Scheduling API. Integromat was used to as integration software as a service to pass the information and automatize the process.
 
-<td>
-<tr align="center"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" align="center" width=50%></img></tr>
-<tr align="center"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" width=50%></img></tr>
-</td>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" align="center" width=50%></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" width=25%></img>
+
 
 **3. Digital Patient Form**
  
@@ -75,10 +74,10 @@ Step-by-step review of implemented improvements:
 
 > In our new model the patient fills out a Google Forms and the data is then stored. After seven days the system checks if the patient filled out the form. We used Integromat as an integration software as a service to pass the information back to the process.
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(1).png" align="center" height="300" width="800" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(1).png" align="center" width=60% ></img>
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(2).png" align="center" height="450" width="300" ></img>
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(3).png" align="center" height="450" width="400" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(2).png" align="center" width=30%></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/Retrieve%20Patient%20Information%20scenario%20(3).png" align="center" width=30%></img>
 
 **4. Check Form Completeness** 
 
@@ -93,8 +92,8 @@ Step-by-step review of implemented improvements:
 
 > A dataset of 300 fictitious patients was generated. Random data were generated for 7 characteristics (smoking status, alcohol consumption, BMI, pacemaker, heart disease, recent heart disease and other severe illness) asked in the patient form and important for determining the ASA risk score. The data were manually corrected when necessary (if pacemaker is true then heart disease is true) and scored by an anesthetist following the ASA recommendations. This dataset was used to create and train a machine learning model on [bigML](https://bigml.com). This ML model was then used as remote API to make ASA score prediction on the data entered by the patient.
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20model%202.png" align="center" height="450" width="550" ></img>
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20prediction.png" align="center" height="450" width="550" ></img>  
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20model%202.png" align="center" width=40%></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Machine%20Learning/ML%20prediction.png" align="center" width=40% ></img>  
 
 **6. Anesthetic Path Decision Support Tool** 
 
