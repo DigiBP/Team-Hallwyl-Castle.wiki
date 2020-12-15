@@ -46,7 +46,7 @@ The following development steps were considered important improvements to ensure
 * Risk assessment  
 * Decision support tool 
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Full BPMN and DMN/TO-BE.png" align="center" height="250" width="1000" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Full BPMN and DMN/TO-BE.png" width=100%></img>
 
 Step-by-step review of implemented improvements: 
 
@@ -63,7 +63,7 @@ Step-by-step review of implemented improvements:
 
 > In our new model, the appointment is sent by e-mail to the patient and the information is directly gathered from the http answer from the Scheduling API. Integromat was used to as integration software as a service to pass the information and automatize the process.
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" align="center" height="300" width="600" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" width=50%></img>
 <img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" height="400" width="250" ></img>
 
 **3. Digital Patient Form**
@@ -118,7 +118,7 @@ To test the whole process, we created fake patient ID. [Here](https://github.com
 
 For testing purposes we defined the waiting time before checking the patients database to 3 minutes. We let the describing to "wait 7 days" because we thought in "a real situation" it would be logical to wait more to let the patient fill the form. If the patient has not filled the form within 7 days then his appointment is canceled and the process should start again. In real life situation our process would then look more like this:
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Full BPMN and DMN/timeline.png" align="center" height="200" width="800" ></img>
+<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Full BPMN and DMN/timeline.png" width=100%></img>
 
 Again we did not do it for 2 reasons:
 - avoid waiting 7 days for each test
