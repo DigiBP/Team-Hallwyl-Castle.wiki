@@ -63,8 +63,10 @@ Step-by-step review of implemented improvements:
 
 > In our new model, the appointment is sent by e-mail to the patient and the information is directly gathered from the http answer from the Scheduling API. Integromat was used to as integration software as a service to pass the information and automatize the process.
 
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" width=50%></img>
-<img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" height="400" width="250" ></img>
+<td>
+<tr align="center"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email.png" align="center" width=50%></img></tr>
+<tr align="center"><img src="https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Integromat/Images/send%20email%20content.png" align="center" width=50%></img></tr>
+</td>
 
 **3. Digital Patient Form**
  
