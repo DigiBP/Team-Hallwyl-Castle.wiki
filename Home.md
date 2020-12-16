@@ -129,7 +129,7 @@ Again we did not do it for 2 reasons:
 
 **4. Working with the decision table**
 
-While the decision table itself is fully automated, the final data field required to evaluate the decision table rules, Expert Opinion, must be entered by the physician at the Consult Patient task.  The physician must enter either 'Proceed', 'Further Assess' or 'Do not proceed'.
+While the decision table itself is fully automated, the final data field required to evaluate the decision table rules, Expert Opinion, must be entered by the physician at the Consult Patient task.  The physician must enter either 'Proceed', 'Further Assess' or 'Do not proceed', and is implemented as a User Task in Heroku.
 
 ## 5 Links to Deliverables 
 
