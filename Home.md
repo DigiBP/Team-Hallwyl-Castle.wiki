@@ -105,7 +105,7 @@ Step-by-step review of implemented improvements:
 
 > Based on a set of Business Rules in the decision table 'DecideAssessmentPath', the decision table automatically triages the patient anesthetic path to "Proceed to Anesthesia Prep', 'Conduct Further Assessment' or 'Notify surgery cancellation'.  The rules have been set such the ML-generated score will take precedence in cases that are clearly low risk based on the patient information, enabling the patient to proceed to subsequent anesthetic path steps (preventing any unnecessary delays), but will intervene to recommend further assessment in cases where there is significant risk based on the ML-generated score but the physician has indicated to further assessment required.  The physician retains the ability to over-rule if he/she believes for whatever reason the patient should not undergo anesthesia.
 
-
+![](https://github.com/DigiBP/Team-Hallwyl-Castle/blob/master/src/main/resources/Full%20BPMN%20and%20DMN/decision%20table.png?raw=true)
 
 ## 4 Running the Process
 
